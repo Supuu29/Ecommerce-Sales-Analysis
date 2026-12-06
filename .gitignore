@@ -1,0 +1,38 @@
+
+# Virtual Environment
+.venv/
+venv/
+
+# Python temporary files
+__pycache__/
+*.pyc
+
+# Environment variables and secrets
+.env
+
+# Jupyter Notebook temporary files
+.ipynb_checkpoints/
+
+# Editor settings
+.vscode/
+# Environment variables
+.env
+.env.*
+
+# Allow example environment file
+!.env.example
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+
+# Python
+__pycache__/
+*.pyc
+
+# OS files
+.DS_Store
+Thumbs.db
+# Dataset files
+data/raw/
+data/processed/

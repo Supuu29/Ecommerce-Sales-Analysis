@@ -1,0 +1,71 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f6f9;
+  color: #212529;
+}
+
+h2 {
+  color: #212529;
+  font-weight: 700;
+}
+
+.nav-item {
+  padding: 10px;
+  cursor: pointer;
+}
+
+.nav-item:hover {
+  background-color: #dee2e6;
+  border-radius: 5px;
+}
+
+/* Dashboard Cards */
+
+.card {
+  border-radius: 12px;
+  transition: transform 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card h3 {
+  font-size: 28px;
+  font-weight: 700;
+  color: #212529;
+}
+
+.card h6 {
+  font-size: 14px;
+  margin-bottom: 12px;
+}
+
+/* Sidebar */
+
+.sidebar {
+  min-height: 100vh;
+  border-right: 1px solid #dee2e6;
+}
+
+.sidebar h5 {
+  font-weight: 700;
+  color: #212529;
+}
+
+.sidebar .nav-link {
+  padding: 12px;
+  border-radius: 8px;
+  font-size: 15px;
+}
+
+.sidebar .nav-link:hover {
+  background-color: #e9ecef;
+  color: #0d6efd !important;
+}
