@@ -24,7 +24,7 @@ function MLDashboard() {
       }
 
       const response = await fetch(
-        "http://127.0.0.1:5000/api/ml/delivery-time",
+       `${import.meta.env.VITE_API_URL}/api/ml/delivery-time`,
         {
           method: "POST",
           headers: { "Content-Type": "application/json" },
@@ -54,7 +54,7 @@ function MLDashboard() {
       }
 
       const response = await fetch(
-        "http://127.0.0.1:5000/api/ml/late-delivery",
+        `${import.meta.env.VITE_API_URL}/api/ml/late-delivery`,
         {
           method: "POST",
           headers: { "Content-Type": "application/json" },
@@ -91,7 +91,7 @@ function MLDashboard() {
       }
 
       const response = await fetch(
-        "http://127.0.0.1:5000/api/ml/customer-segment",
+        `${import.meta.env.VITE_API_URL}/api/ml/customer-segment`,
         {
           method: "POST",
           headers: { "Content-Type": "application/json" },
