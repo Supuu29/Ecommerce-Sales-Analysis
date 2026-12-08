@@ -36,3 +36,10 @@ Thumbs.db
 # Dataset files
 data/raw/
 data/processed/
+isrgrootx1.pem
+.env
+.env.*
+!.env.example
+isrgrootx1.pem
+ecommerce_backup.sql
+ecommerce_backup_tidb.sql
